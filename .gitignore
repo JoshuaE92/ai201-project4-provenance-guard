@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# App data
+data.db
+*.sqlite
+*.sqlite3
+
+# OS
+.DS_Store
